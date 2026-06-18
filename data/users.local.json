@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mqjgdp8a",
+    "name": "Test Learner",
+    "email": "testlearner@example.com",
+    "password": "$2a$10$kRZIF0W1bZVkeklp4thUROIv5iwazbZbeJ4MkF/Y78QUAiZrW1X06",
+    "createdAt": "2026-06-18T12:05:21.388Z"
+  },
+  {
+    "id": "mqjglkyg",
+    "name": "maneeshwar",
+    "email": "maneeshwar836@gmail.com",
+    "password": "$2a$10$bQEfgImAZuWCEch9ZVKoAu8KFDv1c.ayJFT67QSwt89TKyvKagCQG",
+    "createdAt": "2026-06-18T12:11:29.172Z"
+  },
+  {
+    "id": "mqjgmrtn",
+    "name": "varshith",
+    "email": "warmaneesh519@gmail.com",
+    "password": "$2a$10$qvxEEC1E0njkai2hVg8Wzu1HOYsum07eM13RYzPIWMjBVzEG7BGZ2",
+    "createdAt": "2026-06-18T12:12:24.694Z"
+  }
+]
